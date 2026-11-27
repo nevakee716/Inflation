@@ -6,8 +6,8 @@
   "nomenclature": "COICOP 2018",
   "population": "Ensemble des ménages, France",
   "weightUnit": "pour 10000",
-  "fetchedAt": "2026-11-13T14:38:42.199Z",
-  "lastObservation": "2026-10",
+  "fetchedAt": "2026-11-27T16:43:09.546Z",
+  "lastObservation": "2026-11",
   "series": [
     {
       "key": "00",
@@ -17,7 +17,7 @@
       "parent": null,
       "weight": 10000,
       "weightYear": "2026",
-      "lastUpdate": "2026-11-13",
+      "lastUpdate": "2026-11-27",
       "observations": [
         {"date":"1996-01","value":62.81},
         {"date":"1996-02","value":63.05},
@@ -388,7 +388,8 @@
         {"date":"2026-07","value":102.68},
         {"date":"2026-08","value":103.35},
         {"date":"2026-09","value":103.07},
-        {"date":"2026-10","value":103.46}
+        {"date":"2026-10","value":103.46},
+        {"date":"2026-11","value":102.78}
       ]
     },
     {
